@@ -355,7 +355,7 @@ rtp://239.21.1.81:5002?fcc=150.138.8.132:8027&fec=5126
 rtp://239.21.1.82:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="日照综合" tvg-name="日照综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/日照综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://192.168.1.199:16699/http/150.138.8.143/00/SNM/CHANNEL00000262/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}" ,日照综合
 rtp://239.21.1.79:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="日照生活" tvg-name="日照生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/日照生活.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://192.168.1.199:16699/http/150.138.8.143/00/SNM/CHANNEL00000263/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}" ,日照生活
+#EXTINF:-1 tvg-id="日照生活" tvg-name="日照生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/日照.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://192.168.1.199:16699/http/150.138.8.143/00/SNM/CHANNEL00000263/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}" ,日照生活
 rtp://239.21.1.80:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="滨州综合" tvg-name="滨州综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/滨州综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://192.168.1.199:16699/http/150.138.8.143/00/SNM/CHANNEL00000220/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}" ,滨州综合
 rtp://239.21.1.118:5002?fcc=150.138.8.132:8027&fec=5126
