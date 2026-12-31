@@ -325,7 +325,7 @@ rtp://239.21.2.131:5002?fcc=150.138.8.132:8027&fec=5126
 rtp://239.21.2.19:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="济宁生活" tvg-name="济宁生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济宁生活.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000239/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济宁生活
 rtp://239.21.1.139:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="济宁文旅" tvg-name="济宁文旅" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济宁.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000241/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济宁文旅
+#EXTINF:-1 tvg-id="济宁文旅" tvg-name="济宁文旅" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济宁公共.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000241/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济宁文旅
 rtp://239.21.2.20:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="淄博综合" tvg-name="淄博综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/淄博综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000292/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",淄博综合
 rtp://239.21.1.84:5002?fcc=150.138.8.132:8027&fec=5126
