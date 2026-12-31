@@ -41,7 +41,7 @@ rtp://239.21.2.110:5002?fcc=150.138.8.132:8027&fec=5126
 rtp://239.21.1.186:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV-4K 超高清" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV4K.png" group-title="💎 4K超高清" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227239/494657502.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4K 超高清
 rtp://239.21.2.152:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="CCTV-16 4K" tvg-name="CCTV-16 4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16.png" group-title="💎 4K超高清" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224//3221227032/422297679.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 4K
+#EXTINF:-1 tvg-id="CCTV-16" tvg-name="CCTV-16" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/CCTV16.png" group-title="💎 4K超高清" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224//3221227032/422297679.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 4K
 rtp://239.21.2.195:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视-4K" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/湖南卫视4K.png" group-title="💎 4K超高清" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="rtsp://150.138.8.132/PLTV/88888888/224/3221227316/527738296.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视-4K
 rtp://239.21.2.181:5002?fcc=150.138.8.132:8027&fec=5126
@@ -279,7 +279,7 @@ rtp://239.21.2.35:5002?fcc=150.138.8.132:8027&fec=5126
 rtp://239.21.2.34:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="居家购物" tvg-name="居家购物" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/居家购物.png" group-title="🏠 山东省级" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000700/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",居家购物
 rtp://239.21.1.112:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="济南综合" tvg-name="济南综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000312/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南综合
+#EXTINF:-1 tvg-id="济南新闻综合" tvg-name="济南新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000312/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南综合
 rtp://239.21.1.94:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="济南综合" tvg-name="济南综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000312/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南综合
 rtp://239.21.1.62:5002?fcc=150.138.8.132:8027&fec=5126
@@ -287,7 +287,7 @@ rtp://239.21.1.62:5002?fcc=150.138.8.132:8027&fec=5126
 rtp://239.21.1.64:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="济南都市" tvg-name="济南都市" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南都市.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000062/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南都市
 rtp://239.21.1.63:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="济南文旅" tvg-name="济南文旅" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南文旅体育.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000064/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南文旅
+#EXTINF:-1 tvg-id="济南文旅体育" tvg-name="济南文旅体育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南文旅体育.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000064/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南文旅
 rtp://239.21.1.65:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="济南教育" tvg-name="济南教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/济南教育.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000069/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",济南教育
 rtp://239.21.1.133:5002?fcc=150.138.8.132:8027&fec=5126
@@ -303,7 +303,7 @@ rtp://239.21.1.71:5002?fcc=150.138.8.132:8027&fec=5126
 rtp://239.21.1.72:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="青岛教育" tvg-name="青岛教育" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/青岛教育.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000505/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",青岛教育
 rtp://239.21.1.74:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="烟台综合" tvg-name="烟台综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/烟台综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000280/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",烟台综合
+#EXTINF:-1 tvg-id="烟台新闻综合" tvg-name="烟台新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/烟台综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000280/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",烟台综合
 rtp://239.21.1.116:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="烟台经济" tvg-name="烟台经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/烟台经济.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000282/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",烟台经济
 rtp://239.21.1.205:5002?fcc=150.138.8.132:8027&fec=5126
@@ -311,13 +311,13 @@ rtp://239.21.1.205:5002?fcc=150.138.8.132:8027&fec=5126
 rtp://239.21.1.204:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="烟台公共" tvg-name="烟台公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/烟台公共.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000281/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",烟台公共
 rtp://239.21.1.117:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="潍坊综合" tvg-name="潍坊综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/潍坊综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000215/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",潍坊综合
+#EXTINF:-1 tvg-id="潍坊新闻综合" tvg-name="潍坊新闻综合" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/潍坊综合.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000215/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",潍坊综合
 rtp://239.21.1.77:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="潍坊经济" tvg-name="潍坊经济" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/潍坊生活.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000216/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",潍坊经济
+#EXTINF:-1 tvg-id="潍坊经济生活" tvg-name="潍坊经济生活" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/潍坊生活.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000216/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",潍坊经济
 rtp://239.21.1.78:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="潍坊公共" tvg-name="潍坊公共" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/潍坊公共.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000217/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",潍坊公共
 rtp://239.21.2.88:5002?fcc=150.138.8.132:8027&fec=5126
-#EXTINF:-1 tvg-id="潍坊科教" tvg-name="潍坊科教" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/潍坊科教.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000218/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",潍坊科教
+#EXTINF:-1 tvg-id="潍坊科教文化" tvg-name="潍坊科教文化" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/潍坊科教.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00000218/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",潍坊科教
 rtp://239.21.2.89:5002?fcc=150.138.8.132:8027&fec=5126
 #EXTINF:-1 tvg-id="潍坊高新区" tvg-name="潍坊高新区" tvg-logo="https://gh-proxy.org/https://raw.githubusercontent.com/sumingyd/guangyu/main/img/潍坊高新.png" group-title="🏙️ 市级频道" tvg-shift="0" catchup="default" catchup-days="7" catchup-source="http://150.138.8.143/00/SNM/CHANNEL00001106/index.m3u8?startTime=${(b)timestamp}&endTime=${(e)timestamp}",潍坊高新区
 rtp://239.21.2.131:5002?fcc=150.138.8.132:8027&fec=5126
